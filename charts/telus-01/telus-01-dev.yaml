@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: bedairahmed/telus-01-dev
   pullPolicy: IfNotPresent
-  tag: latest
+  tag: 44b9264
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
