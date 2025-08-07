@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: telus-01
+  description: telus-01
+  # Example for optional annotations
+  annotations:
+    github.com/project-slug: cloud-people01/telus-01
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
